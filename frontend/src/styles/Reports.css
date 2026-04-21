@@ -1,0 +1,301 @@
+/* Reports & Analytics Styles - Cyberpunk Theme */
+
+.reports-container {
+  width: 100%;
+  animation: fadeIn 0.6s ease-in;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--gap-lg);
+  flex-wrap: wrap;
+}
+
+.flex-between h1 {
+  color: var(--primary-neon);
+  text-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  gap: var(--gap-xl);
+  margin-bottom: var(--gap-xl);
+}
+
+.grid-2 {
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+}
+
+.card {
+  background: linear-gradient(135deg, rgba(22, 33, 62, 0.8), rgba(15, 52, 96, 0.6));
+  border: 1px solid var(--accent-neon);
+  border-radius: var(--radius-lg);
+  padding: var(--gap-xl);
+  box-shadow: 0 0 30px rgba(255, 190, 11, 0.1);
+  animation: slideInUp 0.6s ease-out;
+  transition: all var(--transition-base);
+}
+
+.card:hover {
+  box-shadow: 0 0 40px rgba(255, 190, 11, 0.2);
+  border-color: var(--tertiary-neon);
+}
+
+.card h3 {
+  color: var(--accent-neon);
+  text-shadow: 0 0 15px rgba(255, 190, 11, 0.3);
+  margin-top: 0;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Recharts Styling */
+.recharts-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.recharts-cartesian-axis-line {
+  stroke: rgba(0, 255, 65, 0.2) !important;
+}
+
+.recharts-cartesian-axis-tick {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+.recharts-tooltip {
+  background: rgba(10, 14, 39, 0.95) !important;
+  border: 1px solid var(--accent-neon) !important;
+  border-radius: 4px !important;
+}
+
+.recharts-tooltip-label {
+  color: var(--primary-neon) !important;
+  font-weight: 700;
+}
+
+.recharts-tooltip-item {
+  color: var(--text-primary) !important;
+}
+
+.recharts-legend-wrapper {
+  padding-top: 16px !important;
+}
+
+.recharts-legend-item-text {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-size: 12px !important;
+}
+
+.recharts-pie-sector {
+  filter: drop-shadow(0 0 10px rgba(255, 190, 11, 0.3));
+}
+
+.recharts-surface {
+  background: transparent !important;
+}
+
+/* Summary Grid */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--gap-lg);
+  margin-top: var(--gap-lg);
+}
+
+.summary-item {
+  background: linear-gradient(135deg, rgba(0, 255, 65, 0.05), rgba(0, 212, 255, 0.05));
+  border: 2px solid var(--primary-neon);
+  border-radius: var(--radius-lg);
+  padding: var(--gap-lg);
+  text-align: center;
+  transition: all var(--transition-base);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.summary-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-neon), transparent);
+  animation: slideInLeft 2s ease-in-out infinite;
+}
+
+.summary-item:hover {
+  transform: translateY(-8px) scale(1.02);
+  border-color: var(--tertiary-neon);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.3), 0 0 20px rgba(0, 255, 65, 0.2);
+}
+
+.summary-label {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: var(--gap-sm);
+  font-weight: 600;
+}
+
+.summary-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary-neon);
+  text-shadow: 0 0 15px rgba(0, 255, 65, 0.4);
+  margin: var(--gap-md) 0;
+  letter-spacing: 2px;
+}
+
+.summary-value.critical {
+  color: #ff0055;
+  text-shadow: 0 0 15px rgba(255, 0, 85, 0.4);
+}
+
+.summary-value.warning {
+  color: var(--accent-neon);
+  text-shadow: 0 0 15px rgba(255, 190, 11, 0.4);
+}
+
+.summary-value.danger {
+  color: var(--secondary-neon);
+  text-shadow: 0 0 15px rgba(255, 0, 110, 0.4);
+}
+
+/* Date Selector */
+.date-selector {
+  padding: 8px 16px;
+  background: rgba(0, 255, 65, 0.05);
+  border: 1px solid var(--primary-neon);
+  border-radius: var(--radius-md);
+  color: var(--primary-neon);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.date-selector:hover {
+  background: rgba(0, 255, 65, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+}
+
+.date-selector:focus {
+  outline: none;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.4);
+}
+
+/* Loading State */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+  font-size: 16px;
+  color: var(--primary-neon);
+  gap: var(--gap-lg);
+  text-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
+}
+
+.spinner {
+  width: 30px;
+  height: 30px;
+  border: 3px solid rgba(0, 255, 65, 0.2);
+  border-top-color: var(--primary-neon);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+/* Export Buttons */
+.export-controls {
+  display: flex;
+  gap: var(--gap-md);
+  margin-bottom: var(--gap-lg);
+  flex-wrap: wrap;
+}
+
+.btn-export {
+  background: linear-gradient(135deg, var(--tertiary-neon), var(--accent-neon));
+  border: 1px solid var(--tertiary-neon);
+  color: #0a0e27;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn-export:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+}
+
+.btn-export:active {
+  transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .flex-between {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .date-selector {
+    width: 100%;
+  }
+
+  .card {
+    padding: var(--gap-lg);
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .summary-value {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-value {
+    font-size: 20px;
+  }
+
+  .export-controls {
+    flex-direction: column;
+  }
+
+  .btn-export {
+    width: 100%;
+  }
+}

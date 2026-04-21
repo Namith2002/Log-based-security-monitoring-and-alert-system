@@ -1,0 +1,67 @@
+/* Breadcrumb Navigation Styles - Cyberpunk Theme */
+
+.breadcrumb-container {
+  margin-bottom: var(--gap-lg);
+  animation: fadeIn 0.4s ease-in;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+  padding: var(--gap-md) var(--gap-lg);
+  background: linear-gradient(90deg, rgba(0, 255, 65, 0.05), transparent);
+  border: 1px solid var(--primary-neon);
+  border-radius: var(--radius-lg);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 0 20px rgba(0, 255, 65, 0.1);
+  flex-wrap: wrap;
+}
+
+.breadcrumb-item {
+  background: transparent;
+  border: none;
+  color: var(--primary-neon);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  text-transform: inherit;
+  letter-spacing: inherit;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumb-item:hover {
+  color: var(--tertiary-neon);
+  text-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+}
+
+.breadcrumb-item.active {
+  color: var(--accent-neon);
+  text-shadow: 0 0 10px rgba(255, 190, 11, 0.3);
+  cursor: default;
+  font-weight: 700;
+}
+
+.breadcrumb-separator {
+  color: rgba(0, 255, 65, 0.5);
+  margin: 0 4px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .breadcrumb {
+    padding: var(--gap-md);
+    font-size: 12px;
+  }
+
+  .breadcrumb-item {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,67 @@
+/* Settings Page Styles */
+
+.settings-container {
+  max-width: 900px;
+}
+
+.settings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: var(--gap-lg);
+  margin-bottom: var(--gap-lg);
+}
+
+.settings-section {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--gap-lg);
+}
+
+.settings-section h3 {
+  margin-bottom: var(--gap-md);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+}
+
+.form-group {
+  margin-bottom: var(--gap-md);
+}
+
+.form-group small {
+  display: block;
+  margin-top: var(--gap-xs);
+  color: var(--text-tertiary);
+  font-size: 12px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-sm);
+  cursor: pointer;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  cursor: pointer;
+}
+
+.date-selector {
+  padding: 8px 12px;
+  background-color: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.date-selector:hover {
+  border-color: var(--primary-color);
+}

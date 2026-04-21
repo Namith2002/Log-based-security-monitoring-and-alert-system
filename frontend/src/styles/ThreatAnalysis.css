@@ -1,0 +1,245 @@
+/* Threat Analysis Styles */
+
+.threat-analysis-container {
+  width: 100%;
+}
+
+.threat-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--gap-lg);
+}
+
+.metric {
+  background: linear-gradient(135deg, var(--bg-tertiary) 0%, var(--bg-hover) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--gap-md);
+  text-align: center;
+  border: 1px solid var(--border-color);
+}
+
+.metric-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--gap-sm);
+}
+
+.metric-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: var(--gap-sm) 0;
+}
+
+.metric-detail {
+  font-size: 12px;
+  color: var(--text-tertiary);
+}
+
+.attack-types {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-md);
+}
+
+.attack-type {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+}
+
+.attack-name {
+  min-width: 120px;
+  font-weight: 500;
+}
+
+.attack-bar {
+  flex: 1;
+  height: 20px;
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.attack-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #00d4ff, #00a6d6);
+  transition: width var(--transition-base);
+}
+
+.attack-count {
+  min-width: 100px;
+  text-align: right;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.threat-ips {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-sm);
+}
+
+.ip-row {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+  padding: var(--gap-md);
+  background-color: var(--bg-tertiary);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-fast);
+}
+
+.ip-row:hover {
+  background-color: var(--bg-hover);
+  transform: translateX(4px);
+}
+
+.ip-rank {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, var(--primary-color), #006b99);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--bg-primary);
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.ip-address {
+  flex: 1;
+}
+
+.ip {
+  font-family: monospace;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ip-threat {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: var(--gap-xs);
+}
+
+.ip-count {
+  font-weight: 600;
+  color: var(--warning-color);
+  min-width: 80px;
+  text-align: right;
+}
+
+.ip-detail-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--gap-md);
+}
+
+.detail-item {
+  background-color: var(--bg-tertiary);
+  padding: var(--gap-md);
+  border-radius: var(--radius-md);
+}
+
+.detail-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: var(--gap-sm);
+}
+
+.detail-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.recent-logs {
+  background-color: var(--bg-tertiary);
+  padding: var(--gap-md);
+  border-radius: var(--radius-md);
+}
+
+.recent-logs h4 {
+  margin-bottom: var(--gap-md);
+  color: var(--text-primary);
+}
+
+.log-entry {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-md);
+  padding: var(--gap-sm) 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.log-entry:last-child {
+  border-bottom: none;
+}
+
+.log-time {
+  font-family: monospace;
+  font-size: 12px;
+  color: var(--text-secondary);
+  min-width: 80px;
+}
+
+.log-event {
+  flex: 1;
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.risk-matrix {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--gap-md);
+}
+
+.risk-item {
+  padding: var(--gap-lg);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  border: 2px solid;
+}
+
+.risk-item.critical {
+  background: rgba(255, 23, 68, 0.1);
+  border-color: var(--critical-color);
+}
+
+.risk-item.high {
+  background: rgba(255, 68, 68, 0.1);
+  border-color: var(--danger-color);
+}
+
+.risk-item.medium {
+  background: rgba(255, 184, 77, 0.1);
+  border-color: var(--warning-color);
+}
+
+.risk-item.low {
+  background: rgba(76, 175, 80, 0.1);
+  border-color: var(--success-color);
+}
+
+.risk-level {
+  font-weight: 700;
+  margin-bottom: var(--gap-sm);
+  font-size: 14px;
+}
+
+.risk-count {
+  font-size: 24px;
+  font-weight: 700;
+  margin: var(--gap-sm) 0;
+  color: var(--primary-color);
+}
+
+.risk-action {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

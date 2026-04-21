@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: log-monitor-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./logs_security.db
+      - SECRET_KEY=${SECRET_KEY:-your-super-secret-key}
+      - SENDER_EMAIL=${SENDER_EMAIL}
+      - SENDER_PASSWORD=${SENDER_PASSWORD}
+      - ENV=production
+    volumes:
+      - ./backend:/app
+      - ./backend/logs_security.db:/app/logs_security.db
+    command: python run.py
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: log-monitor-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000/api
+    depends_on:
+      - backend
+
+  db:
+    image: sqlite:latest
+    container_name: log-monitor-db
+    volumes:
+      - ./database:/var/lib/sqlite
+
+networks:
+  default:
+    name: log-monitor-network
+
+volumes:
+  db_data:
